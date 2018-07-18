@@ -1,1 +1,5 @@
-Welcome to the islp-canada wiki!
+* [Dashboard Access](https://github.com/junthehacker/islp-canada/wiki/Dashboard-Access)
+    * [Access Dashboard](https://github.com/junthehacker/islp-canada/wiki/Dashboard-Access#access-dashboard)
+* [Manage Competitions](https://github.com/junthehacker/islp-canada/wiki/Manage-Competitions)
+    * [Create a Competition](https://github.com/junthehacker/islp-canada/wiki/Manage-Competitions#create-a-competition)
+    * [Modify Competition Status](https://github.com/junthehacker/islp-canada/wiki/Manage-Competitions#modify-competition-status) 
