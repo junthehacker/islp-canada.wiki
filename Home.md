@@ -3,3 +3,7 @@
 * [Manage Competitions](https://github.com/junthehacker/islp-canada/wiki/Manage-Competitions)
     * [Create a Competition](https://github.com/junthehacker/islp-canada/wiki/Manage-Competitions#create-a-competition)
     * [Modify Competition Status](https://github.com/junthehacker/islp-canada/wiki/Manage-Competitions#modify-competition-status) 
+* [Manage Website Content](https://github.com/junthehacker/islp-canada/wiki/Manage-Website-Content)
+    * [Create a New Key/Value Pair](https://github.com/junthehacker/islp-canada/wiki/Manage-Website-Content#create-a-new-keyvalue-pair)
+    * [Edit Key/Value Pair](https://github.com/junthehacker/islp-canada/wiki/Manage-Website-Content#edit-keyvalue-pair)
+    * [Insert Key/Value Pair Into Page](https://github.com/junthehacker/islp-canada/wiki/Manage-Website-Content#insert-keyvalue-pair-into-page)
