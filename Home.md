@@ -7,3 +7,4 @@
     * [Create a New Key/Value Pair](https://github.com/junthehacker/islp-canada/wiki/Manage-Website-Content#create-a-new-keyvalue-pair)
     * [Edit Key/Value Pair](https://github.com/junthehacker/islp-canada/wiki/Manage-Website-Content#edit-keyvalue-pair)
     * [Insert Key/Value Pair Into Page](https://github.com/junthehacker/islp-canada/wiki/Manage-Website-Content#insert-keyvalue-pair-into-page)
+* [Website Content Mapping](https://github.com/junthehacker/islp-canada/wiki/Website-Content-Mapping)
